@@ -1,0 +1,38 @@
+/*Imported the google font*/
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+html,
+body,
+#root,
+.app,
+.content{
+  height:100%;
+  width:100%;
+  font-family: 'Source Sans 3',sans-serif;
+}
+
+.app{
+  display: flex;
+  position: relative;
+}
+
+
+/* Style the scroll bar to fit inside the size of the website */
+::-webkit-scrollbar{
+  width: 10px;
+}
+
+/* Style the Track */
+::-webkit-scrollbar-track{
+  background: #e0e0e0;
+}
+
+/* Style the handle of the scroll bar */
+::-webkit-scrollbar-thumb{
+  background: #888;
+}
+
+/* Styling the handle of the scroll bar on hover */
+::-webkit-scrollbar-thumb:hover{
+  background: #555;
+}
